@@ -1,0 +1,118 @@
+@use "../abstracts/mixins" as *;
+.profile {
+  width: 100%;
+  text-align: center;
+  padding-inline: var(--space-sm);
+  animation: revealAuthPG 0.3s ease;
+
+  .profile-details {
+    display: grid;
+    place-items: center;
+    padding: var(--space-sm);
+    padding-top: var(--space-md);
+
+    .profile-pic {
+      height: 10rem;
+      width: 10rem;
+      margin-bottom: var(--space-xs);
+      position: relative;
+      &::before {
+        content: "";
+        height: 100%;
+        width: 100%;
+        border-radius: 50%;
+        position: absolute;
+        scale: 1.05;
+        border: dashed 1px var(--color-grey-5);
+      }
+
+      img {
+        @include fitImg;
+        border-radius: 50%;
+      }
+    }
+
+    .profile-name {
+      font-size: var(--font-size-xl);
+      font-weight: 600;
+      color: var(--color-grey-2);
+    }
+
+    .profile-mail {
+      font-size: var(--font-size-bs);
+      color: var(--color-grey-6);
+      margin-bottom: var(--space-xs);
+    }
+
+    .btn-edit-profile {
+      padding: var(--space-xs);
+      padding-inline: var(--space-sm);
+      font-size: var(--font-size-bs);
+    }
+  }
+
+  [class*="settings-"]:is(div) {
+    &:not(.settings-appearance) {
+      margin-bottom: var(--space-sm);
+    }
+
+    .heading-4 {
+      margin-bottom: var(--space-xs);
+      color: var(--color-grey-2);
+      text-align: start;
+      padding-left: var(--space-xs);
+    }
+
+    .settings-list {
+      display: flex;
+      flex-direction: column;
+      align-content: center;
+      gap: var(--space-bs);
+      background-color: var(--color-grey-9);
+      padding: var(--space-bs);
+      border-radius: 15px;
+
+      .settings-item {
+        display: grid;
+        grid-template-columns: min-content 1fr max-content;
+        gap: var(--space-sm);
+        align-items: center;
+        cursor: pointer;
+
+        .property {
+          justify-self: start;
+          color: var(--color-grey-3);
+          font-size: var(--font-size-bs);
+        }
+
+        .selection {
+          font-size: var(--font-size-sm);
+          svg {
+            translate: 4px 2px;
+          }
+        }
+      }
+    }
+  }
+
+  .btn-signout {
+    display: inline-block;
+    color: var(--color-grey-3);
+    width: 100%;
+    scale: 0.9;
+    margin: 0 auto;
+    text-decoration: none;
+    text-align: center;
+    font-size: var(--font-size-md);
+    font-family: var(--font-primary);
+    background-color: var(--color-grey-7);
+    padding: var(--space-sm);
+    border-radius: 10px;
+    margin-top: var(--space-md);
+    cursor: pointer;
+
+    i {
+      translate: -0.5rem;
+    }
+  }
+}

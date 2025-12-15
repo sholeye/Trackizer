@@ -1,0 +1,34 @@
+.subscriptions {
+  padding: var(--space-sm) var(--space-bs);
+
+  .sub-list {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-xs);
+    gap: var(--space-xs);
+
+    .sub-item {
+      background-color: var(--color-grey-10);
+      box-shadow: inset 0 0 2px rgb(157, 157, 157);
+      padding: var(--space-sm);
+      border-radius: 15px;
+      min-height: 7rem;
+
+      display: grid;
+      grid-template-columns: repeat(2, min-content) 1fr;
+      gap: var(--space-sm);
+      align-items: center;
+      animation: revealAuthPG 1s;
+
+      .sub-price,
+      .sub-title {
+        font-family: var(--font-primary);
+        font-weight: 600;
+      }
+      .sub-price,
+      .bill-price {
+        justify-self: end;
+      }
+    }
+  }
+}

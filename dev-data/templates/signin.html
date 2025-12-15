@@ -1,0 +1,44 @@
+<section class="signin-layout">
+  <header class="logo">
+    <img src="/assets/logo.png" alt="logo" />
+  </header>
+  <h2 class="heading-2 mb-lg center-text">Welcome Back! 😍</h2>
+  <form class="signin-form auth-form form" action="submit">
+    <label class="input-group" for="email">
+      <span>Email</span>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        value="demo@example.com"
+        required
+      />
+    </label>
+    <label class="input-group" for="password">
+      <span>Password</span>
+      <input
+        type="password"
+        id="password"
+        class="password"
+        name="password"
+        value="@demopass"
+        required
+      />
+    </label>
+    <a
+      href="/auth/forgot-password"
+      class="btn forget-password"
+      data-type="route"
+      >forget password?</a
+    >
+    <p class="paragraph validation-msg">
+      <!-- Create a strong password with 8+ characters, including an
+      uppercase letter, number, and special character -->
+    </p>
+    <button class="btn btn-orange btn-submit">Sign In</button>
+  </form>
+  <p class="paragraph goto-signup-paragraph">
+    Not a <span>Trackizer</span> user yet?
+    <a href="/auth/signup" class="btn" data-type="route">Sign Up</a>
+  </p>
+</section>

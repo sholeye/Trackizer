@@ -1,0 +1,94 @@
+@use '../abstracts/mixins' as *;
+
+.app-layout {
+  // background-color: var(--color-grey-10);
+  height: 100vh;
+
+  display: grid;
+  grid-template-rows: min-content 1fr min-content;
+  padding-top: var(--space-sm);
+  padding-bottom: var(--space-xs);
+
+  .app-heading {
+    position: relative;
+    display: grid;
+    place-items: center;
+    padding-inline: var(--space-bs);
+
+    .heading-4 {
+      text-align: center;
+      color: var(--color-grey-6);
+    }
+
+    a {
+      position: absolute;
+      right: 5%;
+    }
+  }
+
+  .app-main {
+    overflow-y: scroll;
+    @include scroll-style--1(width, '1px');
+  }
+
+  .app-footer {
+    padding-inline: var(--space-bs);
+    position: relative;
+
+    &::before {
+      content: '';
+      position: absolute;
+      background: rgba(0, 0, 0, 0.05);
+      // backdrop-filter: blur(1rem);
+      height: 40%;
+      width: 100%;
+      top: -40%;
+      left: 0;
+    }
+
+    .bottom-nav {
+      position: relative;
+      background-color: var(--color-grey-7);
+
+      display: flex;
+      justify-content: space-between;
+      padding: var(--space-sm);
+      padding-inline: var(--space-bs);
+      border-radius: 15px;
+      border: solid 1px var(--color-grey-6);
+      align-items: center;
+
+      .new-sub {
+        // position: absolute;
+        // top: 0;
+        // left: 50%;
+        // transform: translate(-50%, -50%);
+        height: 4rem;
+        width: 4rem;
+        display: grid;
+        border-radius: 50%;
+        place-items: center;
+        z-index: 1;
+        background-color: var(--color-grey-9);
+        cursor: pointer;
+
+        &:before {
+          content: '';
+          position: absolute;
+          height: 3.7rem;
+          width: 3.7rem;
+          z-index: -1;
+          border-radius: inherit;
+          background:
+            radial-gradient(
+              100% 100% at 50% 100%,
+              rgba(255, 255, 255, 0) 43.25%,
+              rgba(255, 127, 55, 0.5) 100%
+            ),
+            #ff7966;
+          box-shadow: 0px 8px 25px rgba(255, 121, 102, 0.5);
+        }
+      }
+    }
+  }
+}

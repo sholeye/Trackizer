@@ -1,0 +1,71 @@
+@mixin scroll-style--1($property, $value) {
+  &::-webkit-scrollbar {
+    #{$property}: #{$value};
+    background-color: transparent;
+    margin-top: 2rem;
+
+    @media only screen and (hover: none) {
+      display: none;
+    }
+  }
+
+  &::-webkit-scrollbar-thumb {
+    #{$property}: #{$value};
+    background-color: var(--color-grey-light--3);
+    border-radius: 2rem;
+  }
+
+  &::-webkit-scrollbar-button {
+    #{$property}: #{$value};
+    display: block;
+  }
+}
+
+@mixin toggleVisibility($opacity, $visiblity) {
+  opacity: #{$opacity};
+  visibility: #{$visiblity};
+}
+
+@mixin fitImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+@mixin card-shadow($hover: false) {
+  @if $hover {
+    box-shadow:
+      0 15px 35px rgba(0, 0, 0, 0.8),
+      0 8px 15px rgba(0, 0, 0, 0.5);
+  } @else {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  }
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin button-hover($color) {
+  transition: background-color 0.2s ease;
+  &:hover {
+    background: $color;
+  }
+}
+
+@mixin focus-ring($color) {
+  transition: border-color 0.2s ease;
+  &:focus {
+    outline: none;
+    border-color: $color;
+    box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+  }
+}

@@ -1,0 +1,35 @@
+@use '../abstracts/mixins' as *;
+.app {
+  height: 100vh;
+  // min-height: 100%;
+  width: 100%;
+  background-color: var(--color-grey-10);
+  position: relative;
+  overflow: scroll;
+  @include scroll-style--1('height', '0px');
+  @include scroll-style--1('width', '0px');
+  border-radius: 2%;
+  border: solid 1px rgb(52, 50, 50);
+  margin-block: 0.5rem;
+
+  &.disable {
+    filter: brightness(50%);
+    pointer-events: none;
+  }
+}
+
+.app:is(.new-page) {
+  animation: reveal 1s 0.3s;
+}
+
+@keyframes reveal {
+  0% {
+    opacity: 0;
+    scale: 0.5;
+  }
+
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}

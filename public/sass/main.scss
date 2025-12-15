@@ -1,0 +1,31 @@
+@use "./abstracts/mixins";
+@use "./abstracts/variables";
+
+@use "./base/animations";
+@use "./base/base";
+@use "./base/typography";
+@use "./base/utilities";
+
+@use "./components/app-layout.scss";
+@use "./components/app.scss";
+@use "./components/auth-pg";
+@use "./components/_budget";
+@use "./components/button.scss";
+@use "./components/calender.scss";
+@use "./components/card.scss";
+@use "./components/dashboard.scss";
+@use "./components/error.scss";
+@use "./components/loader.scss";
+@use "./components/new-card";
+@use "./components/new-category";
+@use "./components/new-subscription";
+@use "./components/dialogue.scss";
+@use "./components/profile.scss";
+@use "./components/settings-update";
+@use "./components/sub-details.scss";
+@use "./components/welcome.scss";
+
+@use "./layouts/footer";
+@use "./layouts/header";
+@use "./layouts/main-grid";
+@use "./layouts/navigation";

@@ -1,0 +1,207 @@
+@use '../abstracts/mixins' as *;
+
+.calender {
+  height: fit-content;
+  width: 100%;
+
+  .heading-1 {
+    padding-inline: var(--space-sm);
+    padding-top: var(--space-lg);
+    max-width: 50%;
+    line-height: 1;
+    color: var(--color-grey-2);
+  }
+
+  .calender-dashboard {
+    padding-inline: var(--space-sm);
+    padding-bottom: var(--space-bs);
+    background: linear-gradient(
+      var(--color-grey-10),
+      var(--color-grey-9)
+    );
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+
+    margin-top: var(--space-sm);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    row-gap: var(--space-sm);
+
+    .selected-date {
+      color: var(--color-grey-6);
+      font-size: var(--font-size-sm);
+    }
+
+    .subscription-month {
+      justify-self: end;
+      background-color: var(--color-grey-8);
+      padding: var(--space-xs);
+      padding-inline: var(--space-sm);
+      border-radius: 2rem;
+      display: flex;
+      gap: var(--space-xs);
+      align-items: center;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0px rgb(104, 104, 104);
+      position: relative;
+      // overflow: hidden;
+
+      .current-sub-month {
+        font-size: var(--font-size-sm);
+        color: var(--color-grey-5);
+      }
+
+      .chevrolet-icon {
+        color: var(--color-grey-2);
+      }
+
+      .month-list {
+        position: absolute;
+        bottom: -40%;
+        right: 0;
+        list-style: none;
+        color: var(--color-grey-6);
+        display: flex;
+        flex-direction: row;
+        gap: var(--space-xs);
+        @include toggleVisibility(0, 'hidden');
+
+        li {
+          cursor: pointer;
+          font-size: var(--font-size-xs);
+        }
+      }
+
+      &:hover .month-list {
+        @include toggleVisibility(1, 'visible');
+      }
+    }
+
+    .date-list {
+      grid-column: 1 / -1;
+      display: flex;
+      gap: 6px;
+      overflow-x: scroll;
+      @include scroll-style--1(height, '2px');
+
+      .date-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: var(--space-xs);
+        padding-block: var(--space-sm);
+        min-height: 8rem;
+        min-width: 5rem;
+        border-radius: 20px;
+        background-color: var(--color-grey-9);
+        box-shadow: inset 0 -0.5px 1px rgb(157, 157, 157);
+        cursor: pointer;
+        transition: 0.2s;
+
+        .month-day {
+          font-size: var(--font-size-md);
+          color: var(--color-grey-3);
+          font-family: var(--font-primary);
+        }
+
+        .week-day {
+          color: var(--color-grey-6);
+        }
+
+        &:hover {
+          transform: scale(0.95);
+        }
+
+        &:is(.has-subscription) {
+          box-shadow: inset 0 0.5px 1px rgb(157, 157, 157);
+          filter: invert(5%);
+
+          background-color: var(--color-grey-8);
+
+          position: relative;
+          &::before {
+            position: absolute;
+            bottom: 20%;
+            content: '';
+            place-self: center;
+            position: absolute;
+            height: 5px;
+            width: 5px;
+            border-radius: 50%;
+            background-color: var(--color-accent-2);
+          }
+        }
+      }
+    }
+  }
+
+  .upcoming-subscription-overview {
+    padding-inline: var(--space-sm);
+    padding-block: var(--space-xs);
+    padding-top: var(--space-bs);
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    align-items: end;
+
+    .upcoming,
+    .total-bill {
+      justify-self: end;
+    }
+    .selected-month,
+    .total-bill {
+      font-size: var(--font-size-md);
+      font-family: var(--font-primary);
+      line-height: 1;
+    }
+
+    .date {
+      font-size: var(--font-size-xs);
+      color: var(--color-grey-6);
+    }
+
+    .upcoming {
+      color: var(--color-grey-6);
+    }
+  }
+
+  .sub-list {
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(min-content, 48.7%)
+    );
+    justify-content: space-between;
+    // flex-direction: column;
+    // flex-wrap: wrap;
+    padding: var(--space-sm);
+    gap: var(--space-xs);
+
+    .sub-item {
+      background-color: var(--color-grey-9);
+      box-shadow: inset 0 0 2px rgb(157, 157, 157);
+      padding: var(--space-sm);
+      border-radius: 15px;
+      min-height: 7rem;
+
+      display: grid;
+      grid-template-rows: 6rem repeat(2, min-content);
+      gap: var(--space-xs);
+      flex-basis: 48.5%;
+
+      // align-items: center;
+
+      .sub-title {
+        font-family: var(--font-primary);
+        font-weight: 400;
+        font-size: var(--font-size-sm);
+      }
+      .sub-price {
+        font-size: var(--font-size-md);
+        font-weight: 600;
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+.new-category {
+  display: grid;
+  grid-template-rows: repeat(2, min-content);
+  height: 100vh;
+  place-items: center;
+  padding-top: var(--space-md);
+  backdrop-filter: brightness(10%);
+  h4 {
+    background-color: var(--color-black);
+    padding: var(--space-xs);
+    border-radius: 2px;
+  }
+  p {
+    margin-bottom: var(--space-bs);
+    text-transform: capitalize;
+  }
+  form {
+    min-width: 30rem;
+    background-color: var(--color-grey-8);
+    padding: var(--space-sm);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    .input-group {
+      input,
+      textarea {
+        border: solid 1px var(--color-grey-7);
+        background-color: var(--color-grey-8);
+        width: 100%;
+        border-radius: 3px;
+        min-height: 3rem;
+        color: var(--color-grey-3);
+        padding-left: var(--space-xs);
+        outline: none;
+
+        &::placeholder {
+          font-family: var(--font-display);
+        }
+
+        &:focus {
+          transition: 0.2s;
+          border-color: var(--color-grey-6);
+          outline: none;
+        }
+      }
+
+      textarea {
+        min-height: 10rem;
+      }
+    }
+    .action-btn {
+      display: flex;
+      gap: var(--space-xs);
+      width: 100%;
+      justify-content: flex-end;
+
+      .btn {
+        color: var(--color-grey-9);
+        border-radius: 2px;
+        padding: 0.5rem 0.8rem;
+        background-color: var(--color-accent-1);
+        background-color: green;
+        font-size: var(--font-size-sm);
+
+        color: var(--color-grey-3);
+        &:hover {
+          transition: 0.2s;
+          scale: 0.98;
+          opacity: 0.8;
+        }
+      }
+
+      .btn:not(button) {
+        background-color: var(--color-red);
+      }
+    }
+  }
+}
+
+.category-dropdown {
+  background-color: var(--color-grey-4);
+  border-radius: 10px;
+  color: var(--color-grey-9);
+  width: 50%;
+  margin-top: var(--space-bs);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1000;
+
+  h4.heading-4 {
+    color: var(--color-grey-6);
+    text-align: center;
+    padding-top: var(--space-xs);
+  }
+
+  li {
+    list-style: none;
+    padding: var(--space-sm);
+    font-size: var(--font-size-sm);
+  }
+
+  li:hover {
+    background-color: var(--color-grey-5);
+    cursor: pointer;
+  }
+}
+
+.current-category {
+  background-color: cadetblue;
+}

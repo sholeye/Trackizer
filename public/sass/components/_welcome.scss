@@ -1,0 +1,28 @@
+.welcome-layout {
+  background-color: hsla(0, 0%, 14%, 1);
+  background-image:
+    var(--gradient-dark-1), url(/public/assets/bg-element.png);
+  background-repeat: no-repeat;
+  background-position: center 5rem;
+  background-blend-mode: lighten;
+  padding-block: var(--space-md);
+  padding-inline: var(--space-bs);
+  text-align: center;
+  min-height: 100vh;
+
+  display: flex;
+  gap: 50vh;
+  align-content: space-between;
+  flex-direction: column;
+
+  .welcome-action {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+
+    .paragraph {
+      padding-inline: var(--space-xs);
+      display: grid;
+    }
+  }
+}

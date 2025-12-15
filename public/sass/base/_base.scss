@@ -1,0 +1,74 @@
+@use '../abstracts/mixins' as *;
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  box-sizing: border-box;
+  font-family: var(--font-display);
+  color: var(--color-grey-7);
+  background-color: var(--color-grey-8);
+  -webkit-font-smoothing: antialiased;
+
+  // position: relative;
+}
+
+/* Full-page animated gradient background */
+.animated-bg {
+  // position: fixed;
+  // top: 0;
+  // left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    -45deg,
+    #0d0d0d,
+    #1a1a1a,
+    #2a2a2a,
+    #c44a11 /* simple deep red accent */
+  );
+  background-size: 250% 250%;
+  animation: gradientAnimation 30s ease infinite;
+  // z-index: -1; /* stays behind your content */
+}
+
+.not-found {
+  padding: 2rem;
+  place-self: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  h1 {
+    font-size: 4rem;
+    margin: 0;
+    color: #333;
+  }
+  p {
+    font-size: 1.2rem;
+    color: #666;
+    margin: 1rem 0 2rem;
+  }
+  a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background: #e16602;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+  }
+  a:hover {
+    background: #b56702;
+  }
+}

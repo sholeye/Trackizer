@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Track Your Subscriptions and more😍</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://site-assets.fontawesome.com/releases/v6.6.0/css/all.css"
+    />
+    <style>
+      .pre-loader {
+        display: inline-flex;
+        gap: 10px;
+        position: absolute;
+        top: calc(50% - 20px);
+        left: calc(50% - 20px);
+      }
+
+      .pre-loader:before,
+      .pre-loader:after {
+        content: '';
+        height: 20px;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background:
+          linear-gradient(#222 0 0) top/100% 40% no-repeat,
+          radial-gradient(farthest-side, #000 95%, #0000) 50%/8px 8px
+            no-repeat #fff;
+        animation: l7 1.5s infinite alternate ease-in;
+      }
+
+      @keyframes l7 {
+        0%,
+        70% {
+          background-size:
+            100% 40%,
+            8px 8px;
+        }
+
+        85% {
+          background-size:
+            100% 120%,
+            8px 8px;
+        }
+
+        100% {
+          background-size:
+            100% 40%,
+            8px 8px;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="animated-bg">
+    <!-- App Container -->
+    <div class="app def">
+      <div class="pre-loader"></div>
+    </div>
+  </body>
+  <!-- <script>
+    const notyf = new Notyf({
+      duration: 2000, // default duration for all toasts
+      position: {
+        x: 'center', // left or right
+        y: 'top', // top or bottom
+      },
+      types: [
+        {
+          type: 'warning',
+          background: 'orange',
+          icon: {
+            className: 'material-icons',
+            tagName: 'span',
+            text: 'warning',
+          },
+        },
+      ],
+    });
+  </script> -->
+</html>

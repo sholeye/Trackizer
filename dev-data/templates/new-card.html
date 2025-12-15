@@ -1,0 +1,74 @@
+<section class="new-card">
+  <header class="header">
+    <div class="close">
+      <svg class="back-button" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M15 18L9 12L15 6"
+          stroke="#666"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </div>
+    <h3 class="heading-3 heading-3--white">Add new card</h3>
+  </header>
+
+  <form class="form-container form" action="submit">
+    <div class="form-group">
+      <label class="form-label">Card number</label>
+      <div class="card-number-container">
+        <input type="text" class="form-input" value="0012 3456 7890 8845" />
+        <div class="card-icon">VISA</div>
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label">Expiry date</label>
+        <input type="text" class="form-input" value="06/24" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">CVC/CVV</label>
+        <input type="text" class="form-input" value="•••" />
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Cardholder name</label>
+      <input type="text" class="form-input" value="Cameron Williamson" />
+    </div>
+
+    <div class="billing-section">
+      <div class="section-header">
+        <h5 class="section-header heading-5 heading-5--light">
+          Billing address
+        </h5>
+        <svg class="chevron" viewBox="0 0 24 24" fill="none">
+          <path
+            d="M6 9L12 15L18 9"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Address line 1</label>
+        <input type="text" class="form-input" value="4517 Washington Ave." />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Address line 2</label>
+        <input
+          type="text"
+          class="form-input placeholder-text"
+          placeholder="Enter address line 2"
+        />
+      </div>
+    </div>
+    <button class="save-button btn btn-orange">Save card</button>
+  </form>
+</section>

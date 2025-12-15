@@ -1,0 +1,54 @@
+<section class="signup-layout">
+  <header class="logo">
+    <img src="/assets/logo.png" alt="logo" />
+  </header>
+  <h2 class="heading-2 mb-lg center-text">Create a Free Account</h2>
+  <form class="signup-form auth-form form" action="submit">
+    <label class="input-group" for="email">
+      <span>Email</span>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="user@gmail.com"
+        required
+      />
+    </label>
+    <label class="input-group" for="password">
+      <span>Password</span>
+      <input
+        type="password"
+        name="password"
+        class="password"
+        placeholder="Input password (8+ length)"
+        minlength="8"
+        required
+      />
+    </label>
+    <label class="input-group" for="password">
+      <span>Confirm Password</span>
+      <input
+        type="password"
+        name="passwordConfirm"
+        class="password"
+        placeholder="Confirm your password"
+        minlength="8"
+        required
+      />
+    </label>
+    <p class="paragraph validation-msg">
+      <!-- Create a strong password with 8+ characters, including an
+      uppercase letter, number, and special character -->
+    </p>
+    <button class="btn btn-orange btn-submi">
+      <span>Create My Account</span>
+      <!-- <div class="loader">
+        <img src="./assets/loading-spinner.gif" alt="loading..." />
+      </div> -->
+    </button>
+  </form>
+  <p class="paragraph goto-signin-paragraph">
+    Already a <span>Trackizer</span> user?
+    <a href="/auth/signin" class="btn" data-type="route">Sign In</a>
+  </p>
+</section>

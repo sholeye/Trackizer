@@ -1,0 +1,81 @@
+<section class="new-subscription">
+  <header class="sub-heading">
+    <div class="close">
+      <svg
+        width="24"
+        height="13"
+        viewBox="0 0 24 13"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M24 1.83014C24.0008 1.96175 23.9756 2.09221 23.9258 2.21405C23.876 2.33588 23.8027 2.4467 23.71 2.54014L15.54 10.7101C15.0756 11.1758 14.5238 11.5452 13.9164 11.7973C13.3089 12.0493 12.6577 12.1791 12 12.1791C11.3424 12.1791 10.6912 12.0493 10.0837 11.7973C9.47626 11.5452 8.92451 11.1758 8.46005 10.7101L0.290063 2.54014C0.196824 2.4469 0.122863 2.33621 0.0724031 2.21439C0.0219428 2.09257 -0.00402877 1.962 -0.00402877 1.83014C-0.00402878 1.69828 0.0219428 1.56771 0.072403 1.44589C0.122863 1.32407 0.196824 1.21338 0.290062 1.12014C0.383301 1.0269 0.493991 0.952939 0.615813 0.902479C0.737635 0.852019 0.868203 0.826048 1.00006 0.826048C1.13192 0.826048 1.26249 0.852019 1.38431 0.902479C1.50613 0.952939 1.61682 1.0269 1.71006 1.12014L9.88005 9.29014C10.4426 9.85194 11.205 10.1675 12 10.1675C12.7951 10.1675 13.5575 9.85194 14.12 9.29014L22.29 1.12014C22.383 1.02641 22.4936 0.952015 22.6155 0.901246C22.7373 0.850477 22.868 0.82434 23 0.82434C23.132 0.82434 23.2628 0.850477 23.3846 0.901246C23.5065 0.952015 23.6171 1.02641 23.71 1.12014C23.8027 1.21358 23.876 1.32439 23.9258 1.44623C23.9756 1.56807 24.0008 1.69853 24 1.83014Z"
+          fill="#A2A2B5"
+        />
+      </svg>
+    </div>
+    <h3 class="heading-3">New</h3>
+  </header>
+  <p class="title">Add New Subscription</p>
+  <div class="sub-list">
+    <figure class="sub-item">
+      <img src="./assets/Spotify Logo.png" alt="" />
+    </figure>
+    <figure class="sub-item">
+      <img src="./assets/YT Premium Lgoo.png" alt="" />
+    </figure>
+    <figure class="sub-item">
+      <img src="./assets/OneDrive Logo.png" alt="" />
+    </figure>
+  </div>
+  <p class="sub-name">youtube</p>
+
+  <form class="sub-data sub-form form">
+    <label for="service" class="input-group service">
+      <h5 class="heading-5">Service or Company Name</h5>
+      <input
+        type="text"
+        id="service"
+        name="name"
+        placeholder="e.g Youtube"
+        value="Facebook"
+      />
+    </label>
+    <label for="description" class="input-group description">
+      <h5 class="heading-5">Description</h5>
+      <textarea id="description" name="description">afa</textarea>
+    </label>
+    <div class="bill-options">
+      <label for="bill" class="input-group fee">
+        <h5 class="heading-5">Subscription Fee</h5>
+        <input type="number" id="bill" name="amount" value="30" />
+      </label>
+      <div class="option">
+        <label class="date">
+          <span class="property">Billing Start Date</span>
+          <input type="date" name="startDate" value="2025-10-05" />
+        </label>
+        <label class="cycle input-group">
+          <span class="property"
+            >Billing Cycle [daily, weekly, monthly, yearly
+          </span>
+          <input type="text" name="billingCycle" value="weekly" />
+        </label>
+        <label class="plan">
+          <span class="property">Premium</span>
+          <input type="radio" name="plan" value="premium" />
+        </label>
+        <label class="plan">
+          <span class="property">Free Trial</span>
+          <input
+            type="radio"
+            name="plan"
+            checked
+            value="free-trial"
+          />
+        </label>
+      </div>
+    </div>
+    <button class="btn btn-orange btn-submit">Save</button>
+  </form>
+</section>

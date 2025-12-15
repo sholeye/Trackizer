@@ -1,0 +1,83 @@
+@use '../abstracts/mixins' as *;
+
+//colors
+:root {
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  --color-grey-1: #f8f9fa;
+  --color-grey-2: #f1f3f5;
+  --color-grey-3: #e9ecef;
+  --color-grey-4: #dee2e6;
+  --color-grey-5: #ced4da;
+  --color-grey-6: #868e96;
+  --color-grey-7: #495057;
+  --color-grey-7x: #3e3e3ebd;
+  --color-grey-8: #282a2c;
+  --color-grey-9: #212529;
+  --color-grey-10: #1c1e20;
+
+  --color-primary-1: #e4d3ff;
+  --color-primary-2: #c9a7ff;
+  --color-primary-3: #ad7bff;
+  --color-primary-4: #924eff;
+  --color-primary-5: #7722ff;
+  --color-primary-6: #5e00f5;
+
+  --color-secondary-1: #7dffee;
+  --color-secondary-2: #00fad9;
+
+  --color-accent-1: #ffd2cc;
+  --color-accent-2: #ffa699;
+  --color-accent-2: #ff7966;
+
+  --color-red: #fd3535;
+
+  --gradient-dark-1:
+    radial-gradient(
+      at 1% 88%,
+      hsla(111, 0%, 25%, 1) 0px,
+      transparent 40%
+    ),
+    radial-gradient(
+      at 46% 43%,
+      hsla(187, 0%, 19%, 1) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 91% 38%,
+      hsla(0, 0%, 32%, 1) 0px,
+      transparent 50%
+    );
+}
+
+//font sizes
+:root {
+  --font-size-xs: clamp(1rem, 0.857rem + 0.381vw, 1.2rem);
+  --font-size-sm: clamp(1.2rem, 1.057rem + 0.381vw, 1.4rem);
+  --font-size-bs: clamp(1.4rem, 1.257rem + 0.381vw, 1.6rem);
+  --font-size-md: clamp(1.6rem, 1.457rem + 0.381vw, 1.8rem);
+  --font-size-lg: clamp(1.8rem, 1.657rem + 0.381vw, 2rem);
+  --font-size-xl: clamp(2rem, 1.714rem + 0.762vw, 2.4rem);
+  --font-size-xxl: clamp(2.4rem, 1.829rem + 1.524vw, 3.2rem);
+  --font-size-xxxl: clamp(3.2rem, 2.629rem + 1.524vw, 4rem);
+  --font-size-jb: clamp(4rem, 3.429rem + 1.524vw, 4.8rem);
+}
+
+//spaces
+:root {
+  --space-xs: 0.8rem;
+  --space-sm: 1.6rem;
+  --space-bs: 2.5rem;
+  --space-md: 3.2rem;
+  --space-lg: 4.2rem;
+  --space-xl: 5.2rem;
+  --space-xxl: 6.2rem;
+  --space-xxxl: 7.2rem;
+  --space-jb: 8.2rem;
+}
+
+:root {
+  --font-display: 'Lato', sans-serif;
+  --font-primary: 'Lexend', sans-serif;
+}

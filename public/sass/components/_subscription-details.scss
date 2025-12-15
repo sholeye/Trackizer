@@ -1,0 +1,114 @@
+.subscription-details {
+  background-color: var(--color-grey-7);
+  padding-block: var(--space-bs);
+  padding-bottom: unset;
+  max-width: 90%;
+  height: fit-content;
+  margin: 0 auto;
+  transform: translateY(var(--space-bs));
+  border-radius: 15px;
+
+  .sub-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: var(--space-bs);
+    margin-bottom: var(--space-lg);
+    text-align: center;
+
+    .heading-3 {
+      color: var(--color-grey-5);
+    }
+  }
+
+  .sub-preview {
+    border-bottom: dashed var(--color-grey-10) 3px;
+    text-align: center;
+    padding-bottom: var(--space-lg);
+
+    img {
+      height: 10rem;
+    }
+
+    .sub-name {
+      font-size: var(--font-size-xxl);
+      font-weight: 700;
+      color: var(--color-grey-1);
+      margin-bottom: var(--space-xs);
+    }
+
+    .sub-price {
+      font-size: var(--font-size-md);
+      font-weight: 600;
+      color: var(--color-grey-6);
+    }
+  }
+
+  .sub-details {
+    padding: var(--space-sm);
+    position: relative;
+    background-color: var(--color-grey-7x);
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+
+    &:before,
+    &:after {
+      position: absolute;
+      content: "";
+      top: -3%;
+      left: 0;
+      height: 20px;
+      width: 15px;
+      border-radius: 0rem 10rem 10rem 0rem;
+      background: var(--color-grey-10);
+      // clip-path: circle(50% at 10% 50%);
+    }
+    &:after {
+      border-radius: 10rem 0rem 0rem 10rem;
+      right: 0;
+      left: unset;
+    }
+
+    .sub-list {
+      background: var(--color-grey-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-bs);
+      padding: inherit;
+      border-radius: 15px;
+      filter: contrast(85%);
+
+      .sub-item {
+        display: grid;
+        grid-template-columns: max-content 1fr;
+        gap: var(--space-sm);
+        align-items: center;
+        cursor: pointer;
+
+        .property {
+          justify-self: start;
+          color: var(--color-grey-3);
+          font-size: var(--font-size-bs);
+        }
+
+        .selection {
+          color: var(--color-grey-6);
+          justify-self: end;
+          font-size: var(--font-size-sm);
+          svg {
+            translate: 4px 2px;
+          }
+        }
+      }
+    }
+  }
+
+  .btn-save {
+    margin-top: var(--space-md);
+    width: 100%;
+    text-align: center;
+    display: block;
+    background-color: var(--color-grey-7);
+    color: var(--color-grey-1);
+  }
+}

@@ -1,0 +1,119 @@
+<section class="dashboard">
+  <div class="overview-dashboard">
+    <div class="progress-container">
+      <svg
+        width="250"
+        height="250"
+        viewBox="0 0 100 100"
+        style="transform: rotate(-90deg)"
+      >
+        <circle
+          cx="50"
+          cy="50"
+          r="45"
+          fill="none"
+          stroke="var(--color-grey-8)"
+          stroke-width="4"
+        />
+
+        <circle
+          id="progress"
+          cx="50"
+          cy="50"
+          r="45"
+          fill="none"
+          stroke="#ff7966"
+          stroke-width="4"
+          stroke-dasharray="283"
+          stroke-dashoffset="283"
+          stroke-linecap="round"
+        />
+
+        <circle
+          cx="50"
+          cy="50"
+          r="38"
+          fill="none"
+          stroke="var(--color-grey-8)"
+          stroke-width="2"
+          stroke-dasharray="0 10"
+          stroke-dashoffset="0"
+          stroke-linecap="round"
+        />
+      </svg>
+      <div class="progress-text">
+        <img src="./assets/logo.png" alt="logo" class="mb-sm" />
+        <p class="paragraph total-billed">$1,500</p>
+        <p class="paragraph month-billed">
+          <span class="month">January</span> Bills
+        </p>
+        <a class="btn btn-grey-8 nav-link" href="/budget" data-type="route"
+          >My Budget</a
+        >
+      </div>
+    </div>
+    <div class="sub-overview">
+      <div class="paragraph">Getting your stats...</div>
+      <!-- <div class="active-sub sub-overview-item">
+        <h5 class="heading-5">Total Sub</h5>
+        <p class="paragraph price">
+          $5,000 <span class="paragraph count">(10)</span>
+        </p>
+      </div>
+      <div class="billed-sub sub-overview-item">
+        <h5 class="heading-5">Billed Sub</h5>
+        <p class="paragraph price">
+          $3,000 <span class="paragraph count">(6)</span>
+        </p>
+      </div>
+      <div class="unbilled-sub sub-overview-item">
+        <h5 class="heading-5">Unbilled Sub</h5>
+        <p class="paragraph price">
+          $2,000 <span class="paragraph count">(4)</span>
+        </p>
+      </div> -->
+    </div>
+  </div>
+  <div class="sub-toggle-btn">
+    <a
+      class="btn btn-grey-8 btn-sub"
+      for="subscriptions"
+      data-action="toggle-sub-bill-list"
+      >Your Subscriptions</a
+    >
+    <a
+      class="btn btn-bill not-active"
+      for="bills"
+      data-action="toggle-sub-bill-list"
+      >Upcoming bills</a
+    >
+  </div>
+  <div class="sub-toggle-container">
+    <ul class="sub-list">
+      <p class="paragraph"><div style="
+  width: 24px;
+  height: 24px;
+  margin: 20px auto;
+  border: 4px solid #ffedd5;
+  border-top: 4px solid #f97316;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+"></div></p>
+      <!-- <a class="sub-item"
+        ><img src="./assets/Spotify Logo.png" alt="sub logo" />
+        <p class="paragraph sub-title">${elm.name}</p>
+        <p class="paragraph sub-price">$${elm.amount}</p></a
+      > -->
+    </ul>
+    <ul class="bill-list">
+      <!-- <a class="bill-item"
+        ><div class="bill-date">
+          <p class="paragraph bill-month">Jun</p>
+          <p class="paragraph bill-day">25</p>
+        </div>
+        <p class="paragraph bill-title">Spotify</p>
+        <p class="paragraph bill-price">$52.69</p></a
+      > -->
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,230 @@
+@use "../abstracts/mixins" as *;
+
+.card {
+  height: max-content;
+  position: relative;
+  padding-top: var(--space-sm);
+  text-align: center;
+  width: 100%;
+  display: grid;
+  grid-template-rows: repeat(4, max-content);
+
+  // &:before {
+  //   content: "";
+  //   background-color: var(--color-grey-8);
+  //   position: absolute;
+  //   bottom: 0;
+  //   left: 0;
+  //   height: 10rem;
+  //   width: 100%;
+  //   border-top-right-radius: 30px;
+  //   border-top-left-radius: 30px;
+  // }
+
+  .card-list {
+    display: grid;
+    place-items: center;
+    position: relative;
+    width: 100%;
+    height: 38rem;
+  }
+
+  .card-item {
+    display: grid;
+    grid-template-rows: 18rem repeat(3, 3rem) 1fr;
+    justify-content: center;
+    justify-items: center;
+    padding: var(--space-sm);
+    background-color: var(--color-grey-8);
+    min-width: 25rem;
+    max-width: 25rem;
+    height: 35rem;
+    border-radius: 15px;
+    // position: relative;
+    overflow: hidden;
+    z-index: 1;
+    position: absolute;
+    // top: 50%;
+    // left: 50%;
+    // transform: translate(-50%, -50%);
+
+    &::before,
+    &::after {
+      content: "";
+      background-color: var(--color-grey-7);
+      position: absolute;
+      bottom: -20%;
+      left: -2%;
+      height: 30rem;
+      width: 34rem;
+      border-radius: 50%;
+      z-index: -2;
+      transform: translateX(-2rem);
+      opacity: 0.1;
+    }
+
+    &::before {
+      bottom: unset;
+      left: unset;
+      top: -20%;
+      right: -50%;
+      height: 25rem;
+      width: 25rem;
+      backdrop-filter: opacity(0.1);
+      z-index: -1;
+      box-shadow: 0 0 15px rgb(20, 15, 15, 0.2);
+    }
+
+    &:nth-child(2) {
+      filter: contrast(90%);
+      transform: rotate(3deg) translate(2rem, 0.5rem) scale(0.95);
+    }
+
+    &:nth-child(1) {
+      filter: brightness(90%);
+      transform: rotate(6deg) translate(3rem, 1rem) scale(0.95);
+    }
+
+    .card-type {
+      padding-top: var(--space-xxl);
+      position: relative;
+      font-size: var(--font-size-lg);
+      color: var(--color-grey-3);
+
+      &:before,
+      &:after {
+        content: "";
+        position: absolute;
+        top: 10%;
+        left: 45%;
+        height: 3rem;
+        width: 3rem;
+        background-color: orange;
+        border-radius: 50%;
+        opacity: 0.9;
+      }
+
+      &::after {
+        background-color: rgb(246, 73, 10);
+        backdrop-filter: opacity(0.2);
+        left: unset;
+        right: 45%;
+      }
+    }
+    .card-name {
+      font-size: var(--font-size-md);
+      color: var(--color-grey-5);
+    }
+
+    .card-number {
+      font-size: var(--font-size-lg);
+      font-family: var(--font-display);
+    }
+    .card-date {
+      font-size: var(--font-size-md);
+      font-family: var(--font-display);
+    }
+  }
+
+  .heading-4 {
+    color: var(--color-grey-3);
+    font-size: var(--font-size-lg);
+    margin-top: var(--space-md);
+    margin-bottom: var(--space-sm);
+  }
+  .sub-list {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-xs);
+  }
+
+  .btn-new-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-xs);
+    margin: 0 auto;
+    // margin-top: var(--space-xs);
+    box-shadow: inset 0 0px 2px rgb(157, 157, 157);
+    border-radius: 2rem;
+    padding: var(--space-sm);
+    min-height: 7rem;
+    border: dashed 1px var(--color-accent-2);
+    align-self: start;
+    font-size: var(--font-size-sm);
+    z-index: 1;
+    margin-bottom: var(--space-md);
+    width: 80%;
+
+    path {
+      fill: var(--color-accent-2);
+    }
+  }
+
+  //Card List Container
+  .card-container {
+    width: 100%;
+    padding: var(--space-md);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  // Credit Card
+  .credit-card {
+    margin: auto;
+    border-radius: 12px;
+    width: 95%;
+    max-width: 280px;
+    position: relative;
+    transition: all 0.4s ease;
+    @include card-shadow();
+    min-height: 8rem;
+    padding: 20px;
+    background: linear-gradient(135deg, #1c1c1c 0%, #0d0d0d 100%);
+    color: #f5f5f5;
+    border: 1px solid #333;
+
+    &.selectable:hover {
+      cursor: pointer;
+      @include card-shadow($hover: true);
+      transform: translateY(-2px);
+      background: linear-gradient(135deg, #252525 0%, #121212 100%);
+    }
+
+    &::after {
+      content: "CARD";
+      position: absolute;
+      bottom: 12px;
+      right: 20px;
+      font-family: var(--font-primary);
+      font-size: 1.2rem;
+      color: #888;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+  }
+
+  // Card Details
+  .credit-card-last4 {
+    font-size: var(--font-size-bs);
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    &:before {
+      content: "**** **** **** ";
+      color: #666;
+      font-size: 22px;
+    }
+  }
+
+  .credit-card-expiry {
+    font-size: 16px;
+    position: absolute;
+    bottom: 12px;
+    left: 20px;
+    color: #ccc;
+    font-weight: 500;
+  }
+}
